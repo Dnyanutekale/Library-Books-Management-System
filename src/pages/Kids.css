@@ -1,0 +1,207 @@
+.kids-page {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  font-family: 'Outfit', sans-serif;
+}
+
+.kids-hero {
+  background: linear-gradient(135deg, #ff6b6b 0%, #feca57 100%);
+  padding: 4rem;
+  border-radius: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 600px;
+  position: relative;
+  z-index: 10;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  color: white;
+  text-shadow: 2px 2px 0px rgba(0,0,0,0.1);
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.btn-kids {
+  padding: 1rem 2rem;
+  border-radius: 100px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-kids.primary {
+  background: white;
+  color: #ff6b6b;
+}
+
+.btn-kids.secondary {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  backdrop-filter: blur(5px);
+}
+
+.btn-kids:hover {
+  transform: scale(1.05);
+}
+
+.hero-mascot {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.kids-categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.k-cat {
+  padding: 2.5rem;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  color: white;
+  border: none;
+  transition: var(--transition);
+}
+
+.color-1 { background: #48dbfb; }
+.color-2 { background: #1dd1a1; }
+.color-3 { background: #ff9f43; }
+
+.k-cat h3 {
+  font-size: 1.5rem;
+  color: white;
+}
+
+.k-cat:hover {
+  transform: translateY(-10px) rotate(2deg);
+}
+
+.k-section-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.k-section-title h2 {
+  font-size: 2rem;
+  color: #2d3436;
+}
+
+.kids-book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.k-book-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.k-card-inner {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3/4;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.k-card-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.k-card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.k-card-inner:hover .k-card-overlay {
+  opacity: 1;
+}
+
+.btn-play {
+  background: #ff6b6b;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.k-book-card h3 {
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.kids-footer {
+  background: #f1f2f6;
+  text-align: center;
+  padding: 4rem;
+  border-radius: 40px;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+[data-theme='dark'] .kids-footer {
+  background: var(--bg-card);
+}
+
+.btn-join {
+  background: #48dbfb;
+  color: white;
+  padding: 1rem 3rem;
+  border-radius: 100px;
+  font-weight: 800;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  box-shadow: 0 10px 20px rgba(72, 219, 251, 0.3);
+}
+
+@media (max-width: 1024px) {
+  .kids-hero { padding: 2rem; }
+  .hero-content h1 { font-size: 2.5rem; }
+  .hero-mascot { display: none; }
+  .kids-categories { grid-template-columns: 1fr; }
+}
